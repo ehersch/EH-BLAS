@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" role="img" aria-labelledby="title desc">
+<title id="title">Loading a matrix tile and accessing its rows</title>
+<desc id="desc">RAM contains the full matrix B, with a rectangular tile highlighted inside it. An arrow loads that tile into L2. Three highlighted rows in the L2 tile have arrows to corresponding rows in L1, showing successive accesses. Tile and row views are enlarged.</desc>
+<defs><marker id="transfer-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9" fill="#34445a"/></marker></defs>
+<rect width="1000" height="610" fill="#fff"/>
+<style>text{font-family:Arial,sans-serif;fill:#243247;font-size:16px}.head{font-size:23px;font-weight:700}.sub{font-size:14px;fill:#566277}.tiny{font-size:13px}.label{font-size:15px;font-weight:600}.transfer{stroke:#34445a;stroke-width:2;fill:none;marker-end:url(#transfer-arrow)}</style>
+<rect x="15" y="15" width="330" height="515" rx="12" fill="#f6f7f9" stroke="#cbd2dc"/>
+<rect x="390" y="15" width="280" height="515" rx="12" fill="#f1f5ff" stroke="#b4c8f2"/>
+<rect x="760" y="15" width="225" height="515" rx="12" fill="#f6f7f9" stroke="#cbd2dc"/>
+<text x="35" y="51" class="head">RAM</text>
+<text x="35" y="78" class="sub">Full matrix B · 4096 × 4096 ints</text>
+<text x="35" y="99" class="sub">64 MiB</text>
+<rect x="35" y="125" width="290" height="290" fill="white" stroke="#909dad"/>
+<path d="M53.125 125v290 M35 143.125h290" stroke="#e0e5ec"/><path d="M71.25 125v290 M35 161.25h290" stroke="#e0e5ec"/><path d="M89.375 125v290 M35 179.375h290" stroke="#e0e5ec"/><path d="M107.5 125v290 M35 197.5h290" stroke="#e0e5ec"/><path d="M125.625 125v290 M35 215.625h290" stroke="#e0e5ec"/><path d="M143.75 125v290 M35 233.75h290" stroke="#e0e5ec"/><path d="M161.875 125v290 M35 251.875h290" stroke="#e0e5ec"/><path d="M180.0 125v290 M35 270.0h290" stroke="#e0e5ec"/><path d="M198.125 125v290 M35 288.125h290" stroke="#e0e5ec"/><path d="M216.25 125v290 M35 306.25h290" stroke="#e0e5ec"/><path d="M234.375 125v290 M35 324.375h290" stroke="#e0e5ec"/><path d="M252.5 125v290 M35 342.5h290" stroke="#e0e5ec"/><path d="M270.625 125v290 M35 360.625h290" stroke="#e0e5ec"/><path d="M288.75 125v290 M35 378.75h290" stroke="#e0e5ec"/><path d="M306.875 125v290 M35 396.875h290" stroke="#e0e5ec"/><rect x="143" y="249" width="104" height="40" fill="#dbe7ff" stroke="#2563eb" stroke-width="3"/>
+<path d="M143 262h104 M143 275h104" stroke="#8db2fc"/>
+<path d="M195 296v33" stroke="#2563eb"/>
+<text x="195" y="350" text-anchor="middle" class="label">Selected tile of B</text>
+<text x="35" y="452" class="sub">64 rows × 256 columns · 64 KiB</text>
+<text x="35" y="476" class="sub">A rectangle within the full matrix,</text>
+<text x="35" y="497" class="sub">enlarged here so its shape is visible.</text>
+<text x="410" y="51" class="head">L2 cache</text>
+<text x="410" y="78" class="sub">1. Load the selected tile</text>
+<text x="410" y="99" class="sub">Enlarged view of the same tile</text>
+<path d="M250 269H405" class="transfer"/>
+<text x="352" y="247" text-anchor="middle" class="tiny">load tile</text>
+<rect x="410" y="175" width="235" height="235" fill="#dbe7ff" stroke="#2563eb" stroke-width="2"/>
+<path d="M410 194.58333333333334h235" stroke="#aac4f5"/><path d="M410 214.16666666666666h235" stroke="#aac4f5"/><path d="M410 233.75h235" stroke="#aac4f5"/><path d="M410 253.33333333333331h235" stroke="#aac4f5"/><path d="M410 272.9166666666667h235" stroke="#aac4f5"/><path d="M410 292.5h235" stroke="#aac4f5"/><path d="M410 312.08333333333337h235" stroke="#aac4f5"/><path d="M410 331.66666666666663h235" stroke="#aac4f5"/><path d="M410 351.25h235" stroke="#aac4f5"/><path d="M410 370.83333333333337h235" stroke="#aac4f5"/><path d="M410 390.41666666666663h235" stroke="#aac4f5"/><path d="M439.375 175v235" stroke="#c2d4f6"/><path d="M468.75 175v235" stroke="#c2d4f6"/><path d="M498.125 175v235" stroke="#c2d4f6"/><path d="M527.5 175v235" stroke="#c2d4f6"/><path d="M556.875 175v235" stroke="#c2d4f6"/><path d="M586.25 175v235" stroke="#c2d4f6"/><path d="M615.625 175v235" stroke="#c2d4f6"/><rect x="410" y="214" width="235" height="19" fill="#2563eb"/><text x="421" y="228" style="fill:white;font-size:12px">row 0</text><path d="M648 223.5H779" class="transfer"/><rect x="783" y="210" width="180" height="27" fill="#2563eb" fill-opacity=".13" stroke="#2563eb" stroke-width="1.5"/><text x="873" y="228" text-anchor="middle" class="tiny">row 0 · 256 ints</text><rect x="410" y="273" width="235" height="19" fill="#c2522b"/><text x="421" y="287" style="fill:white;font-size:12px">row 1</text><path d="M648 282.5H779" class="transfer"/><rect x="783" y="269" width="180" height="27" fill="#c2522b" fill-opacity=".13" stroke="#c2522b" stroke-width="1.5"/><text x="873" y="287" text-anchor="middle" class="tiny">row 1 · 256 ints</text><rect x="410" y="332" width="235" height="19" fill="#087f76"/><text x="421" y="346" style="fill:white;font-size:12px">row 2</text><path d="M648 341.5H779" class="transfer"/><rect x="783" y="328" width="180" height="27" fill="#087f76" fill-opacity=".13" stroke="#087f76" stroke-width="1.5"/><text x="873" y="346" text-anchor="middle" class="tiny">row 2 · 256 ints</text><text x="410" y="452" class="sub">Keep reusing the tile before</text>
+<text x="410" y="476" class="sub">loading the next tile from RAM.</text>
+<text x="780" y="51" class="head">L1 cache</text>
+<text x="780" y="78" class="sub">2. Access tile rows</text>
+<text x="780" y="99" class="sub">Successive row accesses</text>
+<text x="873" y="395" text-anchor="middle" class="sub">Each row is 1 KiB</text>
+<text x="780" y="452" class="sub">Use nearby values in L1</text>
+<text x="780" y="476" class="sub">during the inner loop.</text>
+<text x="25" y="558" class="sub">Schematic: highlighted tile and rows are enlarged, not to scale. Cache transfers happen in 128-byte lines.</text>
+<text x="25" y="584" class="sub">A 1 KiB tile row spans 8 cache lines. The full 64 KiB tile can also fit in a performance core’s 128 KiB L1.</text>
+</svg>

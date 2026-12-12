@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+<title id="title">Loop order versus storage layout</title>
+<desc id="desc">Two bar charts compare speed ratios at selected matrix sizes. The dashed line marks equal speed.</desc>
+<rect width="1100" height="460" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#222;font-size:13px}.title{font-size:19px;font-weight:bold}.small{font-size:11px}</style>
+<text x="55" y="28" class="title" text-anchor="start">Changing loop order</text>
+<text x="55" y="51" class="" text-anchor="start">i-k-j speed ÷ i-j-k speed</text>
+<rect x="55" y="72" width="12" height="12" fill="#2563eb"/>
+<text x="73" y="83" class="" text-anchor="start">Flat array</text>
+<rect x="240" y="72" width="12" height="12" fill="#d97706"/>
+<text x="258" y="83" class="" text-anchor="start">Vector of vectors</text>
+<path d="M55,345.0h480" stroke="#e5e7eb"/>
+<text x="47" y="349.0" class="" text-anchor="end">0×</text>
+<path d="M55,312.14285714285717h480" stroke="#e5e7eb"/>
+<text x="47" y="316.14285714285717" class="" text-anchor="end">1×</text>
+<path d="M55,279.2857142857143h480" stroke="#e5e7eb"/>
+<text x="47" y="283.2857142857143" class="" text-anchor="end">2×</text>
+<path d="M55,246.42857142857144h480" stroke="#e5e7eb"/>
+<text x="47" y="250.42857142857144" class="" text-anchor="end">3×</text>
+<path d="M55,213.57142857142858h480" stroke="#e5e7eb"/>
+<text x="47" y="217.57142857142858" class="" text-anchor="end">4×</text>
+<path d="M55,180.71428571428572h480" stroke="#e5e7eb"/>
+<text x="47" y="184.71428571428572" class="" text-anchor="end">5×</text>
+<path d="M55,147.85714285714286h480" stroke="#e5e7eb"/>
+<text x="47" y="151.85714285714286" class="" text-anchor="end">6×</text>
+<path d="M55,115.0h480" stroke="#e5e7eb"/>
+<text x="47" y="119.0" class="" text-anchor="end">7×</text>
+<text x="89.28571428571428" y="367" class="small" text-anchor="middle">64</text>
+<rect x="64.28571428571428" y="314.3630853406285" width="23" height="30.63691465937146" fill="#2563eb"/>
+<text x="75.78571428571428" y="307.3630853406285" class="small" text-anchor="middle">0.9×</text>
+<rect x="90.28571428571428" y="314.8275417439703" width="23" height="30.17245825602969" fill="#d97706"/>
+<text x="101.78571428571428" y="307.8275417439703" class="small" text-anchor="middle">0.9×</text>
+<text x="157.85714285714286" y="367" class="small" text-anchor="middle">256</text>
+<rect x="132.85714285714286" y="287.6126245327588" width="23" height="57.387375467241206" fill="#2563eb"/>
+<text x="144.35714285714286" y="280.6126245327588" class="small" text-anchor="middle">1.7×</text>
+<rect x="158.85714285714286" y="280.21577902671623" width="23" height="64.78422097328375" fill="#d97706"/>
+<text x="170.35714285714286" y="273.21577902671623" class="small" text-anchor="middle">2.0×</text>
+<text x="226.42857142857142" y="367" class="small" text-anchor="middle">512</text>
+<rect x="201.42857142857142" y="287.6015674672675" width="23" height="57.39843253273252" fill="#2563eb"/>
+<text x="212.92857142857142" y="280.6015674672675" class="small" text-anchor="middle">1.7×</text>
+<rect x="227.42857142857142" y="282.95579200062787" width="23" height="62.044207999372105" fill="#d97706"/>
+<text x="238.92857142857142" y="275.95579200062787" class="small" text-anchor="middle">1.9×</text>
+<text x="295.0" y="367" class="small" text-anchor="middle">1,000</text>
+<rect x="270.0" y="313.8229876675469" width="23" height="31.17701233245312" fill="#2563eb"/>
+<text x="281.5" y="306.8229876675469" class="small" text-anchor="middle">0.9×</text>
+<rect x="296.0" y="263.5422127737035" width="23" height="81.45778722629649" fill="#d97706"/>
+<text x="307.5" y="256.5422127737035" class="small" text-anchor="middle">2.5×</text>
+<text x="363.57142857142856" y="367" class="small" text-anchor="middle">1,024</text>
+<rect x="338.57142857142856" y="266.55087608419933" width="23" height="78.44912391580068" fill="#2563eb"/>
+<text x="350.07142857142856" y="259.55087608419933" class="small" text-anchor="middle">2.4×</text>
+<rect x="364.57142857142856" y="262.11971537202976" width="23" height="82.88028462797024" fill="#d97706"/>
+<text x="376.07142857142856" y="255.11971537202976" class="small" text-anchor="middle">2.5×</text>
+<text x="432.14285714285717" y="367" class="small" text-anchor="middle">2,000</text>
+<rect x="407.14285714285717" y="292.81857484597845" width="23" height="52.181425154021525" fill="#2563eb"/>
+<text x="418.64285714285717" y="285.81857484597845" class="small" text-anchor="middle">1.6×</text>
+<rect x="433.14285714285717" y="139.9523766993251" width="23" height="205.0476233006749" fill="#d97706"/>
+<text x="444.64285714285717" y="132.9523766993251" class="small" text-anchor="middle">6.2×</text>
+<text x="500.7142857142857" y="367" class="small" text-anchor="middle">2,048</text>
+<rect x="475.7142857142857" y="131.81695185764283" width="23" height="213.18304814235717" fill="#2563eb"/>
+<text x="487.2142857142857" y="124.81695185764283" class="small" text-anchor="middle">6.5×</text>
+<rect x="501.7142857142857" y="129.93587752865045" width="23" height="215.06412247134955" fill="#d97706"/>
+<text x="513.2142857142858" y="122.93587752865045" class="small" text-anchor="middle">6.5×</text>
+<path d="M55,312.14285714285717h480" stroke="#333" stroke-dasharray="5 4"/>
+<text x="295.0" y="390" class="" text-anchor="middle">Matrix size n</text>
+<text x="605" y="28" class="title" text-anchor="start">Changing storage layout</text>
+<text x="605" y="51" class="" text-anchor="start">Flat speed ÷ vector-of-vectors speed</text>
+<rect x="605" y="72" width="12" height="12" fill="#2563eb"/>
+<text x="623" y="83" class="" text-anchor="start">i-k-j</text>
+<rect x="790" y="72" width="12" height="12" fill="#d97706"/>
+<text x="808" y="83" class="" text-anchor="start">i-j-k</text>
+<path d="M605,345.0h480" stroke="#e5e7eb"/>
+<text x="597" y="349.0" class="" text-anchor="end">0×</text>
+<path d="M605,293.8888888888889h480" stroke="#e5e7eb"/>
+<text x="597" y="297.8888888888889" class="" text-anchor="end">1×</text>
+<path d="M605,242.77777777777777h480" stroke="#e5e7eb"/>
+<text x="597" y="246.77777777777777" class="" text-anchor="end">2×</text>
+<path d="M605,191.66666666666669h480" stroke="#e5e7eb"/>
+<text x="597" y="195.66666666666669" class="" text-anchor="end">3×</text>
+<path d="M605,140.55555555555557h480" stroke="#e5e7eb"/>
+<text x="597" y="144.55555555555557" class="" text-anchor="end">4×</text>
+<text x="639.2857142857143" y="367" class="small" text-anchor="middle">64</text>
+<rect x="614.2857142857143" y="286.17805802065493" width="23" height="58.821941979345056" fill="#2563eb"/>
+<text x="625.7857142857143" y="279.17805802065493" class="small" text-anchor="middle">1.2×</text>
+<rect x="640.2857142857143" y="287.0698001530811" width="23" height="57.93019984691894" fill="#d97706"/>
+<text x="651.7857142857143" y="280.0698001530811" class="small" text-anchor="middle">1.1×</text>
+<text x="707.8571428571429" y="367" class="small" text-anchor="middle">256</text>
+<rect x="682.8571428571429" y="293.9655560739151" width="23" height="51.03444392608489" fill="#2563eb"/>
+<text x="694.3571428571429" y="286.9655560739151" class="small" text-anchor="middle">1.0×</text>
+<rect x="708.8571428571429" y="287.3875605804023" width="23" height="57.61243941959771" fill="#d97706"/>
+<text x="720.3571428571429" y="280.3875605804023" class="small" text-anchor="middle">1.1×</text>
+<text x="776.4285714285714" y="367" class="small" text-anchor="middle">512</text>
+<rect x="751.4285714285714" y="294.0414523979256" width="23" height="50.95854760207444" fill="#2563eb"/>
+<text x="762.9285714285714" y="287.0414523979256" class="small" text-anchor="middle">1.0×</text>
+<rect x="777.4285714285714" y="289.91691519683917" width="23" height="55.08308480316083" fill="#d97706"/>
+<text x="788.9285714285714" y="282.91691519683917" class="small" text-anchor="middle">1.1×</text>
+<text x="845.0" y="367" class="small" text-anchor="middle">1,000</text>
+<rect x="820.0" y="294.1305637538788" width="23" height="50.86943624612121" fill="#2563eb"/>
+<text x="831.5" y="287.1305637538788" class="small" text-anchor="middle">1.0×</text>
+<rect x="846.0" y="212.09080171402834" width="23" height="132.90919828597166" fill="#d97706"/>
+<text x="857.5" y="205.09080171402834" class="small" text-anchor="middle">2.6×</text>
+<text x="913.5714285714286" y="367" class="small" text-anchor="middle">1,024</text>
+<rect x="888.5714285714286" y="293.97141029127647" width="23" height="51.028589708723544" fill="#2563eb"/>
+<text x="900.0714285714286" y="286.97141029127647" class="small" text-anchor="middle">1.0×</text>
+<rect x="914.5714285714286" y="291.08908515330035" width="23" height="53.910914846699676" fill="#d97706"/>
+<text x="926.0714285714286" y="284.08908515330035" class="small" text-anchor="middle">1.1×</text>
+<text x="982.1428571428571" y="367" class="small" text-anchor="middle">2,000</text>
+<rect x="957.1428571428571" y="294.0130587813794" width="23" height="50.986941218620565" fill="#2563eb"/>
+<text x="968.6428571428571" y="287.0130587813794" class="small" text-anchor="middle">1.0×</text>
+<rect x="983.1428571428571" y="144.64611764836715" width="23" height="200.35388235163285" fill="#d97706"/>
+<text x="994.6428571428571" y="137.64611764836715" class="small" text-anchor="middle">3.9×</text>
+<text x="1050.7142857142858" y="367" class="small" text-anchor="middle">2,048</text>
+<rect x="1025.7142857142858" y="294.20491066141886" width="23" height="50.79508933858116" fill="#2563eb"/>
+<text x="1037.2142857142858" y="287.20491066141886" class="small" text-anchor="middle">1.0×</text>
+<rect x="1051.7142857142858" y="293.75670739466625" width="23" height="51.24329260533374" fill="#d97706"/>
+<text x="1063.2142857142858" y="286.75670739466625" class="small" text-anchor="middle">1.0×</text>
+<path d="M605,293.8888888888889h480" stroke="#333" stroke-dasharray="5 4"/>
+<text x="845.0" y="390" class="" text-anchor="middle">Matrix size n</text>
+<text x="550" y="422" class="" text-anchor="middle">Dashed line = same speed. Above 1× favors i-k-j (left) or flat storage (right).</text>
+<text x="550" y="445" class="small" text-anchor="middle">Selected sizes; ratios use mean execution times across three seeds.</text>
+</svg>
